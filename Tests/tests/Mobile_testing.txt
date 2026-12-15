@@ -1,0 +1,9 @@
+Partial of Mobile tetsing : 
+---Manual testing : It can be done by using chrome browser 
+
+--Automation testing    :   by using playwright 
+
+update playwright mobile config : enable mobile browser 
+mention -- test.use('device details) in automation script
+
+Emmulators are nothing but virtual orginal mobile

@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Playwright reports and results
+playwright-report/
+test-results/
+**/playwright-report/
+**/test-results/
+
+# Allure reports
+allure-report/
+allure-results/
+**/allure-report/
+**/allure-results/
+
+# Environment files
+.env
+.env.*
+
+# Logs
+*.log
+npm-debug.log*
+
+# Operating system files
+.DS_Store
+Thumbs.db 
+
+# Generated screenshots
+screenshots/
+**/screenshots/
+*screenshots*

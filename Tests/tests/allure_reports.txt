@@ -1,0 +1,39 @@
+First there are 2 parts Html reports and aLLURE Reports 
+
+
+Html reports ------built in reports, PASS/FAIL
+Allure reports ----extended report,pass/Fail in graphs
+for generating the allure reports ,firstly we need to do some configurations 
+first is -------updating the playwright config file
+reporter : [['html'],['playwright-allure']]
+
+Second is -------install allure for project so for that one run the command 
+npm install -D allure-playwright allure-commandline 
+
+D - dependency
+
+
+after installing allure  
+
+
+
+run command like --------npx allure generate allure-results --clean
+
+run the peojectc required file 
+
+
+suppose I run the file like TC_drag_drop.spec.ts 
+
+
+then we will be able to see the allure-report and allure-results in our local folder(file maanger) 
+but when we try to open the index it will come like 500(failed to fetch error) 
+
+
+so for this issue we have to run through by giving command like  
+npx allure open  
+
+
+
+
+Jenkins - CI/CD tool - Continous Integration & Continous Deployment 
+In framework jenkins is used for schedule run 

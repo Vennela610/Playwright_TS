@@ -1,0 +1,4 @@
+We can verify the playwright using except Module :
+By using except 
+Like import{test,except} from '@playwright/test';
+except = Assertion = Condition is true it will continue execution

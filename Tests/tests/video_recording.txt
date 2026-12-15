@@ -1,0 +1,16 @@
+In playwright no need of to write any predefined methods to reacord any test case so just in playwright_config file 
+
+add 
+use {
+    video:'on',
+
+
+}
+
+
+that above is aenough so whatever the file you want to reacord
+you can just run the file in terminal will check in the resoective project folder(file manager -check)
+
+
+suppose 
+C:\Users\i-vennela.alavala\OneDrive - Feuji Software Solutions Pvt Ltd\Desktop\Playwright_TS\playwright-report\data

@@ -1,0 +1,4 @@
+Codegen.txt which is used to auto-genrate the code by doing test steps recording.
+
+
+npx playwright codegen application url(which I want to automate)

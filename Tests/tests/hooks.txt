@@ -1,0 +1,14 @@
+hooks : Which is used to execute to start and ending of the program
+test.beforeAll();   - which is used to execute before executing of any other test() methods. 
+test.afterAll();  - which is used to execute after executing the all test() methods.
+test.beforeEach(); - which is executed before of every test() method is executed.
+test.afterEach();  - which is executed afer of every test() method is executed 
+
+
+---------------------Interview questions------------------------------------------------------------
+
+difference bewtween 
+test.beforeAll()/test.afterAll()       &         test.beforeEach()/test.afterEach()   
+
+
+

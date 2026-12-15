@@ -1,0 +1,3 @@
+Drag & drop : drag an element on webpage and drop an element on webpage.
+we got predefined method for this darg and drop 
+source(element drag).dragTo(element drop);

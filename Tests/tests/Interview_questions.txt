@@ -1,0 +1,68 @@
+what is automation testing 
+A test automation framework is a set of assumptions,concepts and tools that provide support 
+for automated software testing.
+The main advantage of such a framework is the low cost for maintenance.If there is any change 
+to any test case then only the test case file needs to be updated and the Driverscript
+and startup script will remain the same. 
+Ideally there is no need to update the scripts incase of changes to the application
+
+
+
+Simple defination :                       
+Instead of writing automation scripts randomly, a framweork gives a proper 
+building structure like  a real software project.
+
+
+
+
+
+
+
+
+
+
+
+
+Aurtomation Frameworks : 
+Creation of folder structure with standard rules like the rules are mainly 2 
+1.design of automation framework done by testlead 
+2. Design of automation scripts 
+
+
+
+
+general meaning of hybrid - combination
+
+
+
+Hybrid framework : Combine/Integarting multiple features into one framework 
+or combine/Intergrating any two frameworks into one framework.
+
+
+
+based on our project requirement we are combining multiple features.
+
+
+
+playwright   +             Allurereports  +                          Testsuite        +               Jenkins         +               github    +              Github actions
+developing AS       gnerating extended reports       executing  group oftestcases               for schedule run            Repository(Common Storage)
+
+
+Jenkins : ------In framework jenkins is used for schedule run 
+Note :   Download & install JDK in local System. 
+Steps : 
+1.Download & install jenkins.exe 
+2.Install nodeJS plug-in in Jenkins 
+3.Configure Nodejs in Jenkins 
+4.Create  a Schedule. 
+5.advantage of jenkins : 
+how many times will execute,will tyrack it  
+
+
+
+Download steps for Github : 
+Download and install Git for windows.
+perform signup and then login into Github account - https://github.com/
+-create new repository and save repository url in text file  
+-add files to repository 
+perform commit/push/pull actions 
