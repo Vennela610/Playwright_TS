@@ -1,0 +1,8 @@
+POM Framework in playwright: 
+What is Page Object Model(POM)
+POM is a design pattern used in utomation testing where: 
+1.Each web page of the application is represented as a seperate class
+2.All locators + actions of that page are stored in one place 
+3.Test scripts only call page methods,not locators directly.
+
+In short  : Test logic is not equal to Page logic
